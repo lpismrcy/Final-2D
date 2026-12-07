@@ -10,6 +10,9 @@ public class HUD : MonoBehaviour
     // Add member variables for all of the Text you'll need to update.
     [SerializeField] private TextMeshProUGUI _gameTime;
     [SerializeField] private List<GameObject> _checklistItems;
+    [SerializeField] private TextMeshProUGUI _commonItem;
+    [SerializeField] private TextMeshProUGUI _uncommonItem;
+    [SerializeField] private TextMeshProUGUI _rareItem;
 
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)
@@ -47,12 +50,15 @@ public class HUD : MonoBehaviour
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
     {
         // Update all of the text.
+        _commonItem.text = "Common: " + commonPoints;
+        _uncommonItem.text = "Uncommon: " + uncommonPoints;
+        _rareItem.text = "Rare: " + rarePoints;
     }
 
     // ------------------------------------------------------------------------
     public void UpdateTimerText (float timeLeft)
     {
         // Update the timer text.
-        _gameTime.text = timeLeft.ToString();
+        _gameTime.text = timeLeft.ToString("F2");
     }
 }

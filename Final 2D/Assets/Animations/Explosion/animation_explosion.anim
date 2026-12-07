@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: animation_explosion
-  serializedVersion: 7
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -22,23 +22,23 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 1970515570, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
-    - time: 0.083333336
-      value: {fileID: -42071657, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - time: 0.16666667
-      value: {fileID: 882691121, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
-    - time: 0.25
-      value: {fileID: 1726229807, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+      value: {fileID: -42071657, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - time: 0.33333334
-      value: {fileID: 1772398308, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+      value: {fileID: 882691121, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - time: 0.41666666
-      value: {fileID: -840781565, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
-    - time: 0.5
-      value: {fileID: 29932545, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+      value: {fileID: 1726229807, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - time: 0.5833333
-      value: {fileID: -688868035, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+      value: {fileID: 1772398308, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - time: 0.6666667
+      value: {fileID: -840781565, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+    - time: 0.8333333
+      value: {fileID: 29932545, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+    - time: 1
+      value: {fileID: -688868035, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
+    - time: 1.1666666
       value: {fileID: 589025955, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
-    - time: 0.75
+    - time: 1.25
       value: {fileID: 328092798, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     attribute: m_Sprite
     path: 
@@ -61,6 +61,7 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping:
     - {fileID: 1970515570, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
     - {fileID: -42071657, guid: fd9503c17fe4248f6a32d00e3c8bc029, type: 3}
@@ -77,12 +78,12 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.8333333
+    m_StopTime: 1.3333334
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
     m_HasAdditiveReferencePose: 0
-    m_LoopTime: 1
+    m_LoopTime: 0
     m_LoopBlend: 0
     m_LoopBlendOrientation: 0
     m_LoopBlendPositionY: 0

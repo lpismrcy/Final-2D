@@ -4,8 +4,9 @@ using UnityEngine;
 public enum Rarity
 {
     Common,
+    Uncommon,
     Rare,
-    Lengendary
+
 }
 
 
@@ -14,7 +15,7 @@ public class Kickable : MonoBehaviour
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private GameObject _explosionVfxPrefab;
     // Add a member variable to represent this item's rarity.
-    [SerializeField] private int _rarity;
+    [SerializeField] public Rarity _rarity;
     private bool _wasKicked;
     private GameController _gameController;
 
@@ -45,14 +46,19 @@ public class Kickable : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         // If this object was kicked, explode.
-        Explode();
+        if (gameObject.tag == "wasKicked")
+        {
+            gameObject.tag = "exploding";
+            Explode();
+        }
     }
 
     // ------------------------------------------------------------------------
     private void Explode()
     {
         // Create the explosion VFX.
-
+        Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
+        Destroy(gameObject);
         // Destroy this item.
     }
 }

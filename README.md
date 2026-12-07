@@ -4,7 +4,7 @@
 The first big bug I faced in this game was implementing the movement sysetem, more specifically it adding in the jump. When I first added in the jump, the player would continually keep floating into space. At first I thought this was the Unity Physics system proppeling the player as of result of overlapping hitboxes, but when I adjusted the player position, the issue continued. I messed around with changing the Rigidbody2d type between dynamic, static and kinetic, but this did not solve this. I found the issue was that I had a semicolon after my if statement that detected if the jump button was pressed, which always activates it. At this point in time the jump was working on a translate system, so it just moved the player into the sky endlessly. After removing the semicolon the jump still felt off so I changed the jump to work with _rigidbody,velocity, whcih gave the player the proper floaty feeling required for this platformer. 
 
 ### Milestone 2
-TODO.
+A simple issue that I faced while working on milestone 2 was an issue with my tilemaps. What I had decided to do was use two main tilemaps for the game, one for the background, and one for the walls/platforms. What would seperate the two would be the use of a tilemap collider in walls/platfrom tilemap. After playtesting everything seemed to be going well, until I would press the play again button, and then the background tilemap would appear in front of the forground tilemap. I thought this could be a simple issue that could be fixed by setting inspector layer in front of one another. So what I did was create 2 layers, one for the forground and one for the background, yet this did not work. I was confused as to why this was not working, but I soon found the issue. Instead of adjusting the layers in the inspectoer, I needed to edit the layer in the tilemap renderer. This solved the issue by making the platforms/walls alway appear in front of the background istead of 50% of the time.
 
 ## Playtesting Reports
 ### Milestone 1
@@ -16,10 +16,10 @@ Hello Sam, overall the game seems pretty put together and the decoration is pret
 
 ### Milestone 2
 #### Report 1
-TODO.
+Hello Christine, my first impression of the game is that it is absolutely beautiful. Your detailing and decoration looks really nice. I know someone has already mentioned it but the lighting effects are really nice. Anyway the game feels good for the most part but could use some fine tweaking. The movement is a little too floaty in my opinion, and the kicks a little weak. Overall the game is all there a fun to play, but with some tweaks would make it even better.
 
 #### Report 2
-TODO.
+Hello Nathaniel, overall the game feels pretty good and is well polished. I think the style direction is extremely nice. Overall I felt the level design was quite good. Some places of improvement could be adding a little more power to the kick, and potentially changing some platform positions. Also some visual feedback for the jump would be nice. Overall though a pretty good play. One major thing is your game description says use WASD, but only arrow keys worked for me.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
